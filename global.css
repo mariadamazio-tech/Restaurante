@@ -1,0 +1,195 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f7f3ee;
+    color: #29221e;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    background: #fffdfa;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #96351e;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #29221e;
+    margin: 0 12px;
+    font-size: 13px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 13px 20px;
+    background: #96351e;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.banner {
+    margin: 25px auto;
+    width: 90%;
+    min-height: 480px;
+    background:
+        linear-gradient(90deg, #1c130dcc, #1c130d55),
+        url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600") center/cover;
+    display: flex;
+    align-items: center;
+    padding: 55px;
+    color: white;
+    border-radius: 6px;
+}
+
+.banner-texto {
+    max-width: 550px;
+}
+
+.banner h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.banner p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.claro {
+    background: transparent;
+    border: 1px solid white;
+}
+
+.conceito {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+.conceito h2,
+.espaco h2,
+.reserva h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.conceito > p,
+.espaco p {
+    color: #82766d;
+    margin-bottom: 30px;
+}
+
+.pratos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.pratos article {
+    background: white;
+    padding-bottom: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.pratos img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.pratos h3 {
+    margin: 15px 0 8px;
+}
+
+.pratos p {
+    color: #82766d;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.pratos strong {
+    color: #96351e;
+}
+
+.espaco {
+    padding: 90px 10%;
+    text-align: center;
+    background: #eee5dc;
+}
+
+.reserva {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.reserva form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 14px;
+    border: 1px solid #ddd0c4;
+    border-radius: 4px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #29221e;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .banner {
+        padding: 25px;
+    }
+
+    .banner h1 {
+        font-size: 38px;
+    }
+
+    .pratos {
+        grid-template-columns: 1fr;
+    }
+}
