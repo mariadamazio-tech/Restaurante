@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+
+    <!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cardápio de Pratos e Bebidas — Kōji Izakaya</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ba94709448285c13===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97724',
+        'light-primary': '#7E240F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E3B24',
+        'light-on-primary-container': '#FFC7BA',
+        'light-secondary': '#954A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD933F',
+        'light-on-secondary-container': '#693300',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FCF9F5',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EF',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EAE8E4',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#FBDCD5',
+        'light-on-surface-variant': '#57423D',
+        'light-outline': '#8A726C',
+        'light-outline-variant': '#DDC0B9',
+        'light-inverse-surface': '#31302E',
+        'light-inverse-on-surface': '#F3F0EC',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB4A3',
+        'dark-on-primary': '#621000',
+        'dark-primary-container': '#9E3B24',
+        'dark-on-primary-container': '#FFC7BA',
+        'dark-secondary': '#FFB785',
+        'dark-on-secondary': '#502500',
+        'dark-secondary-container': '#B65C01',
+        'dark-on-secondary-container': '#FFFBFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#131311',
+        'dark-on-background': '#E5E2DE',
+        'dark-surface': '#131311',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-on-surface': '#E5E2DE',
+        'dark-surface-variant': '#57423D',
+        'dark-on-surface-variant': '#DDC0B9',
+        'dark-outline': '#A58B85',
+        'dark-outline-variant': '#57423D',
+        'dark-inverse-surface': '#E5E2DE',
+        'dark-inverse-on-surface': '#31302E',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Playfair Display"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Bar (verbatim shell parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-xl py-md flex items-center justify-between gap-lg">
+        <a href="../home-landing/HomeLanding.html" class="flex items-center gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">ramen_dining</span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kōji Izakaya</span>
+        </a>
+
+        <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-xl">
+          <a href="#topo" aria-current="page" class="font-body text-label-lg text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Cardápio</a>
+          <a href="../home-landing/HomeLanding.html#historia" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Nossa História</a>
+          <a href="../home-landing/HomeLanding.html#espaco" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">O Espaço</a>
+          <a href="../home-landing/HomeLanding.html#reservas" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Reservas</a>
+        </nav>
+
+        <div class="flex items-center gap-md">
+          <!-- COMPONENT: button-secondary -->
+          <a href="../home-landing/HomeLanding.html#reservas" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-sm px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Reservar mesa</span>
+          </a>
+
+          <!-- COMPONENT: button-with-icon -->
+          <a href="#delivery-bar" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm px-md py-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Pedir delivery</span>
+            <span id="nav-cart-count" class="font-mono text-mono-md bg-light-primary-container text-light-on-primary-container px-sm rounded-full tabular-nums hidden" data-design-text-token="mono-md">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="topo" class="flex-1">
+
+      <!-- Page Header & Dietary Filters -->
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low py-2xl">
+        <div class="max-w-[1200px] mx-auto px-xl flex flex-col gap-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-lg">
+            <div class="flex flex-col gap-sm max-w-2xl">
+              <span class="font-body text-label-md text-light-primary uppercase" data-design-text-token="label-md">Menu Completo · Salão &amp; Delivery</span>
+              <h1 class="font-headline text-display-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Cardápio de Pratos e Bebidas
+              </h1>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Caldos cozidos lentamente, espetos na brasa binchōtan, entradas para compartilhar e uma seleção curada de saquês e coquetéis.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-sm" role="group" aria-label="Filtrar por preferência">
+              <button type="button" data-filter="all" class="filter-chip px-md py-sm rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Todos os itens</span>
+              </button>
+              <button type="button" data-filter="veg" class="filter-chip px-md py-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Vegetariano / Vegano</span>
+              </button>
+              <button type="button" data-filter="na" class="filter-chip px-md py-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Sem álcool</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quick Section Jump Links -->
+          <div class="flex flex-wrap items-center gap-md pt-md border-t border-light-outline-variant">
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Ir para:</span>
+            <a href="#entradas" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Entradas &amp; Gyoza</a>
+            <a href="#ramen" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Ramen &amp; Caldos</a>
+            <a href="#robata" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Grelha Robata</a>
+            <a href="#bebidas" class="font-body text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Saquês &amp; Drinks</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Entradas & Gyoza -->
+      <section id="entradas" class="py-2xl border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-[1200px] mx-auto px-xl flex flex-col gap-xl">
+          <div class="flex items-baseline justify-between gap-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Entradas &amp; Gyoza</h2>
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">03 pratos</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
+            <article data-tags="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9T6fXbTf5Js509En2AhYB0Z6dj-DRr1tW71aa67MmOLbJZB7m8x05CJ5xVxxqNpHXvRSPcP-5eJgAPua38jWn6jgTM2VZvMzFe6mm-ME6W4avuj7lVLCTF8yn9_AFkEGRBB_cwMcF0NlTWjBxH74BhM6CjA-MlFVg3Qb0vL5QUqPMoRCU3FMCUbaha6gZFfu8OhbxwobbYjIiIcpgSCxkBaNoVU7clVkcqBYmWg5qarbrWP0" alt="Gyoza de Porco selado na chapa com molho ponzu" class="w-full h-52 object-cover" data-stitch-original-src="6e417f2f0259ac9a===../../images/dish_gyoza.jpg">
+                <div class="p-lg flex flex-col gap-sm">
+                  <header class="flex items-baseline justify-between gap-md">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Gyoza de Porco</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 38,00</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Seis unidades seladas na chapa crocante com recheio de lombo, gengibre e molho ponzu.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">6 unidades</span>
+                <button type="button" data-add-item="Gyoza de Porco" data-add-price="38" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-tags="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4wYwJdKSkfTQ8Xagtl-gqf84bRqG-hBDdd3NOCABDpEJgTjW3KZhKBQw15yLrygK5G8KnKOREwnN92O7rulxIb5N7P6weMOHFaCq80ObYvKu9AZliWBgI_-tMwLr8tgULMRR7ko22nmMbi_bVge52aqlfi3pEjxr4SBRVg2HwLnZYUG1dJ3wMh2VpjK4vhumayTP9nrIDp3I0YMyfiznELBB5YcBG-5WNMqMzX4zedQJ_yCHXVw" alt="Karaage Crocante com limão e maionese kewpie" class="w-full h-52 object-cover" data-stitch-original-src="56e3138e335c9d2b===../../images/dish_karaage.jpg">
+                <div class="p-lg flex flex-col gap-sm">
+                  <header class="flex items-baseline justify-between gap-md">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Karaage Crocante</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 42,00</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Sobrecoxa marinada em saquê e gengibre, empanada em fécula e servida com maionese kewpie.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Para compartilhar</span>
+                <button type="button" data-add-item="Karaage Crocante" data-add-price="42" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-tags="all veg" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEG_ibntoo3p0Wvwjzbr4utMhOvMRaPgG2iRX3A9VvDPAv7QD2ZlleWz-fX60QQ0M6J5xlXp-JRqYECW0wnvUCqETO3WMQs4CTxy2X1Q0evxvm4KWrGEOZDLq9QNyF6Wf6JzWRO3O7csUJ6aG1pRCr9vwmE0R6tk-EJ9Q_EoBQjFTN7SWiO-rUIhzVw3v7LsxS3jjoMoSEClgHqtQXe0uz-8dNJ5M61ahHoSXS6r_fdoZwtZYlgA" alt="Edamame Togarashi salteado com gergelim" class="w-full h-52 object-cover" data-stitch-original-src="d641b7ff1c6849b1===../../images/dish_edamame.jpg">
+                <div class="p-lg flex flex-col gap-sm">
+                  <header class="flex items-baseline justify-between gap-md">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Edamame Togarashi</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 26,00</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Vagens salteadas no óleo de gergelim tostado, flor de sal e toque cítrico de shichimi.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Vegano</span>
+                <button type="button" data-add-item="Edamame Togarashi" data-add-price="26" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Ramen & Caldos -->
+      <section id="ramen" class="py-2xl border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-[1200px] mx-auto px-xl flex flex-col gap-xl">
+          <div class="flex items-baseline justify-between gap-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Ramen &amp; Caldos</h2>
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">03 pratos</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
+            <article data-tags="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe2eyR5LgPJZnY-z-2Xt2ZKkSMZmskhzsPLtJiObf23nt5Vn-jbz8_99WrahIo7U7vJmFQ3NqbLza1eRehuvMrTI9J3faHcMvbxUAM8ekRIZLDxT6028h7Ls3M1cqnzWSkVF7g6Kyx5Rm25Rij7N_6J4xTg_pEbpHhVgHKcqhpkFJ4qQuU5VqDE2mRxUsgk_yqgwvYQU1dEyU6Q_3fPbsMT-2VRJMnIx8772ewnJ9OxjIq_qKcU9Y" alt="Tonkotsu Ramen Clássico com chashu e ovo marinado" class="w-full h-52 object-cover" data-stitch-original-src="10f7c7c69360172e===../../images/dish_tonkotsu.jpg">
+                <div class="p-lg flex flex-col gap-sm">
+                  <header class="flex items-baseline justify-between gap-md">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Tonkotsu Clássico</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 68,00</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Caldo cremoso de porco cozido por 18 horas, chashu maçaricado, ajitama e óleo de alho negro.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Mais pedido</span>
+                <button type="button" data-add-item="Tonkotsu Clássico" data-add-price="68" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-tags="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPP_Y4JpEX0wMteKn1FJDE94ARwUm9QwaPEWI6aMU--ZI6rLxX5RwWyMOjfE8xfRII7Kfg1bzzEn31OSg6ik_IHIXQUw6-BODt3L9YMYUoTtEiIYG0B5HEphXTuNVO6LCW3MWd1AFmQ5wKBof8pCr78FsumyN7Xhh1Ev-8LFt3QFCM9aQfjAId2JKi4q1gbNw0BWGgg8oBSLT1gtfNx5jOkqALd7st6qna3vZvALIHWR7A0ePs" alt="Spicy Miso Kōji com missô vermelho e milho tostado" class="w-full h-52 object-cover" data-stitch-original-src="76e2af4e7351f668===../../images/dish_robata.jpg">
+                <div class="p-lg flex flex-col gap-sm">
+                  <header class="flex items-baseline justify-between gap-md">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Spicy Miso Kōji</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 72,00</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Missô vermelho fermentado na casa, pasta de pimenta togarashi, broto de bambu e milho tostado.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Picância média</span>
+                <button type="button" data-add-item="Spicy Miso Kōji" data-add-price="72" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-tags="all veg" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9T6fXbTf5Js509En2AhYB0Z6dj-DRr1tW71aa67MmOLbJZB7m8x05CJ5xVxxqNpHXvRSPcP-5eJgAPua38jWn6jgTM2VZvMzFe6mm-ME6W4avuj7lVLCTF8yn9_AFkEGRBB_cwMcF0NlTWjBxH74BhM6CjA-MlFVg3Qb0vL5QUqPMoRCU3FMCUbaha6gZFfu8OhbxwobbYjIiIcpgSCxkBaNoVU7clVkcqBYmWg5qarbrWP0" alt="Shoyu Ramen de Cogumelos Shiitake e Yuzu" class="w-full h-52 object-cover" data-stitch-original-src="6e417f2f0259ac9a===../../images/dish_gyoza.jpg">
+                <div class="p-lg flex flex-col gap-sm">
+                  <header class="flex items-baseline justify-between gap-md">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Shoyu de Cogumelos</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 64,00</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Caldo leve de kombu e shiitake defumado, tofu grelhado na brasa e raspas de yuzu fresco.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Opção vegana</span>
+                <button type="button" data-add-item="Shoyu de Cogumelos" data-add-price="64" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Grelha Robata -->
+      <section id="robata" class="py-2xl border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-[1200px] mx-auto px-xl flex flex-col gap-xl">
+          <div class="flex items-baseline justify-between gap-md">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Grelha Robata</h2>
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">03 pratos</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
+            <article data-tags="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPP_Y4JpEX0wMteKn1FJDE94ARwUm9QwaPEWI6aMU--ZI6rLxX5RwWyMOjfE8xfRII7Kfg1bzzEn31OSg6ik_IHIXQUw6-BODt3L9YMYUoTtEiIYG0B5HEphXTuNVO6LCW3MWd1AFmQ5wKBof8pCr78FsumyN7Xhh1Ev-8LFt3QFCM9aQfjAId2JKi4q1gbNw0BWGgg8oBSLT1gtfNx5jOkqALd7st6qna3vZvALIHWR7A0ePs" alt="Espetos de Yakitori Tsukune grelhados na binchōtan" class="w-full h-52 object-cover" data-stitch-original-src="76e2af4e7351f668===../../images/dish_robata.jpg">
+                <div class="p-lg flex flex-col gap-sm">
+                  <header class="flex items-baseline justify-between gap-md">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Yakitori Tsukune</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 34,00</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Espetos de frango moído na ponta da faca, glaceados com molho tare e gema curada.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">2 unidades</span>
+                <button type="button" data-add-item="Yakitori Tsukune" data-add-price="34" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-tags="all veg" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPP_Y4JpEX0wMteKn1FJDE94ARwUm9QwaPEWI6aMU--ZI6rLxX5RwWyMOjfE8xfRII7Kfg1bzzEn31OSg6ik_IHIXQUw6-BODt3L9YMYUoTtEiIYG0B5HEphXTuNVO6LCW3MWd1AFmQ5wKBof8pCr78FsumyN7Xhh1Ev-8LFt3QFCM9aQfjAId2JKi4q1gbNw0BWGgg8oBSLT1gtfNx5jOkqALd7st6qna3vZvALIHWR7A0ePs" alt="Nasu Dengaku: berinjela assada no carvão com missô e gergelim" class="w-full h-52 object-cover" data-stitch-original-src="76e2af4e7351f668===../../images/dish_robata.jpg">
+                <div class="p-lg flex flex-col gap-sm">
+                  <header class="flex items-baseline justify-between gap-md">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Nasu Dengaku</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 32,00</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Berinjela japonesa assada inteira no carvão com missô branco doce e gergelim tostado.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Vegetariano</span>
+                <button type="button" data-add-item="Nasu Dengaku" data-add-price="32" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+
+            <article data-tags="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwLVr10y2y46T2qO85ocT2WupfhYjsvlXnwJ8d-Z2OX_X4Jcz34cT4VwezzdvQctxeXVNTF4UxMT4KkWNiUBmfQBVfOmm8guQMvj0Pz_eXFpI9HKLoiYaRk1-zyrWZM_PdEp5ISeQQov7sJzvCTeZmSHHik6oZgApdKzDWWd2Et_W4JjkRJumzS7ILeUHtCTiNs6ij9xaoi3ez9zGbeLzvdtG_BPJQnllpjQXQvU_2VF_e13A" alt="Polvo grelhado na binchōtan com manteiga de shoyu" class="w-full h-52 object-cover" data-stitch-original-src="3cc65edf71061e79===../../images/dish_polvo.jpg">
+                <div class="p-lg flex flex-col gap-sm">
+                  <header class="flex items-baseline justify-between gap-md">
+                    <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Polvo na Binchōtan</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 58,00</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Tentáculo grelhado em alta temperatura com manteiga de shoyu, batata doce e nirá.
+                  </p>
+                </div>
+              </div>
+              <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Especial do dia</span>
+                <button type="button" data-add-item="Polvo na Binchōtan" data-add-price="58" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                  <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Saquês & Drinks + Delivery Bar -->
+      <section id="bebidas" class="py-2xl bg-light-surface-container-low">
+        <div class="max-w-[1200px] mx-auto px-xl flex flex-col gap-2xl">
+          <div class="flex flex-col gap-xl">
+            <div class="flex items-baseline justify-between gap-md">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Saquês &amp; Drinks</h2>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">03 bebidas</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
+              <article data-tags="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDWWRNFZWCpmA8Svt3AMMsgjzW8rZayWMyoaXNjvoXDHXux959Ovf2AMZuQ7ofQj3A43G51lV-1BlgAbLID0TizqvNt6h5xyFYj4vaG4IB7C5c4Rs7N7dijH37R0_wvpGphMsdiT_gSTFYzVCz40cAHLpRFG8ct226ny22ABdEAECKCuiXJGZSIqRiNBoX6yxd2qLiiqli3JTS-i2Y1k6UCxoinkP1bZH9ka-RV1p_qbmYopH_sj8vZBdeV8Jaa" alt="Yuzu Highball com gelo cristalino e casca de yuzu" class="w-full h-52 object-cover" data-stitch-original-src="d1039451a286e481===../../images/drink_yuzu_highball.jpg">
+                  <div class="p-lg flex flex-col gap-sm">
+                    <header class="flex items-baseline justify-between gap-md">
+                      <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Yuzu Highball</h3>
+                      <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 39,00</span>
+                    </header>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Whisky japonês Suntory Toki, suco de yuzu fresco e água com gás ultra-gaseificada.
+                    </p>
+                  </div>
+                </div>
+                <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                  <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Coquetel da casa</span>
+                  <button type="button" data-add-item="Yuzu Highball" data-add-price="39" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                    <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                  </button>
+                </footer>
+              </article>
+
+              <article data-tags="all" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLHTHoJ-5hE1uFY3MqI0LDmglND3_hFp47_UlBXP6BdjB1Z9KBQMR8ftwjd59tiK9qMYlSutZgBbyN0RD9Uyx4pcgOiDTkgTB8UixkRBmSqAsDZLbuX4yxv7DVE9dIrRpMhj3E7sFxW8CYUYY_NnRLDD9oyQfRXxmrbmzczmwLHDVRaq_v3KWqjAXVNOimFHGMMYAyqxWV_CN-FWaazsYTk_95uDQ3MWUQmnQdTi6V6Kmq7iCCV-1q-Q" alt="Junmai Daiginjo servido em masu de cedro" class="w-full h-52 object-cover" data-stitch-original-src="fd28e5941e484c9b===../../images/drink_sake_masu.jpg">
+                  <div class="p-lg flex flex-col gap-sm">
+                    <header class="flex items-baseline justify-between gap-md">
+                      <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Junmai Daiginjo</h3>
+                      <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 54,00</span>
+                    </header>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Taça de 150ml servida gelada no masu de cedro, notas florais e final limpo.
+                    </p>
+                  </div>
+                </div>
+                <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                  <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Saquê artesanal</span>
+                  <button type="button" data-add-item="Junmai Daiginjo" data-add-price="54" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                    <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                  </button>
+                </footer>
+              </article>
+
+              <article data-tags="all veg na" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="menu-item h-full flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+                <div>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1fQteFHpKIYVGclVoDxauPlwjnjBbhw2UzFFPverbs8AHTb-814dUN8Z3OstobgRYt9gQDkt3ZPkECOfpwFi6HXWJzPVYM6Z2Zy6SEJ13o6Ch8WJqyTbu_Qlmhxd2bGKvxcv0Sz9wNLfaPA2ZIbUWiVWGJn0Dsp4rzimmGAAGoUi3UuGJUIGXmxzRbISwRtoQQWvyvNrt1jeYa2WG538g3ahPK0FzNUXmd0wROyq8BIzfHB1tYmGcTZilPgA" alt="Matcha Tonic gelado com rodela de limão" class="w-full h-52 object-cover" data-stitch-original-src="2355f4e8b85aa59e===../../images/drink_matcha_tonic.jpg">
+                  <div class="p-lg flex flex-col gap-sm">
+                    <header class="flex items-baseline justify-between gap-md">
+                      <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Matcha Tonic</h3>
+                      <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">R$ 22,00</span>
+                    </header>
+                    <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                      Matcha cerimonial de Uji batido na hora sobre água tônica artesanal e limão cravo.
+                    </p>
+                  </div>
+                </div>
+                <footer class="px-lg pb-lg pt-sm flex items-center justify-between border-t border-light-outline-variant mx-lg">
+                  <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Sem álcool</span>
+                  <button type="button" data-add-item="Matcha Tonic" data-add-price="22" class="add-to-order inline-flex items-center gap-xs px-md py-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                    <span class="font-body text-label-lg" data-design-text-token="label-lg">Adicionar</span>
+                  </button>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <!-- Inline Delivery Summary Bar -->
+          <div id="delivery-bar" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-md">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">delivery_dining</span>
+              <div class="flex flex-col">
+                <span id="order-summary-title" class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Seu pedido de delivery está vazio</span>
+                <span id="order-summary-sub" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Escolha pratos acima para entrega em Pinheiros, Jardins e Vila Madalena.</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-md">
+              <span id="order-total" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">R$ 0,00</span>
+              <button id="checkout-btn" type="button" disabled class="inline-flex items-center justify-center gap-sm px-lg py-sm rounded bg-light-primary text-light-on-primary disabled:bg-light-surface-container-high disabled:text-light-on-surface-variant disabled:cursor-not-allowed transition-colors duration-state-change ease-state-change">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Finalizar pedido</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer (verbatim shell parity) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low py-xl">
+      <div class="max-w-[1200px] mx-auto px-xl flex flex-col sm:flex-row items-center justify-between gap-md">
+        <div class="flex items-center gap-sm">
+          <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">ramen_dining</span>
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Kōji Izakaya</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          © 2026 Kōji Izakaya · Pinheiros, São Paulo. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Dietary Filter Chips
+    const filterChips = document.querySelectorAll('.filter-chip');
+    const menuItems = document.querySelectorAll('.menu-item');
+
+    filterChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const filter = chip.getAttribute('data-filter');
+
+        filterChips.forEach((c) => {
+          c.classList.remove('bg-light-primary', 'text-light-on-primary');
+          c.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+        });
+        chip.classList.add('bg-light-primary', 'text-light-on-primary');
+        chip.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+
+        menuItems.forEach((item) => {
+          const tags = (item.getAttribute('data-tags') || '').split(' ');
+          if (filter === 'all' || tags.includes(filter)) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Delivery Order State
+    const orderItems = [];
+    const navCartCount = document.getElementById('nav-cart-count');
+    const orderSummaryTitle = document.getElementById('order-summary-title');
+    const orderSummarySub = document.getElementById('order-summary-sub');
+    const orderTotal = document.getElementById('order-total');
+    const checkoutBtn = document.getElementById('checkout-btn');
+
+    function formatBRL(val) {
+      return 'R$ ' + val.toFixed(2).replace('.', ',');
+    }
+
+    document.querySelectorAll('.add-to-order').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const name = btn.getAttribute('data-add-item');
+        const price = Number(btn.getAttribute('data-add-price'));
+        orderItems.push({ name, price });
+
+        const total = orderItems.reduce((sum, item) => sum + item.price, 0);
+        const count = orderItems.length;
+
+        navCartCount.textContent = count;
+        navCartCount.classList.remove('hidden');
+        orderSummaryTitle.textContent = `${count} ${count === 1 ? 'item selecionado' : 'itens selecionados'} para delivery`;
+        orderSummarySub.textContent = orderItems.map((i) => i.name).join(', ');
+        orderTotal.textContent = formatBRL(total);
+        checkoutBtn.disabled = false;
+      });
+    });
+
+    checkoutBtn.addEventListener('click', () => {
+      if (orderItems.length === 0) return;
+      orderSummaryTitle.textContent = 'Pedido enviado para a cozinha!';
+      orderSummarySub.textContent = 'Previsão de entrega: 35–40 minutos em Pinheiros e região.';
+      orderItems.length = 0;
+      navCartCount.classList.add('hidden');
+      checkoutBtn.disabled = true;
+    });
+  </script>
+
+
+</body></html>
+</head>
+<body>
+    
+</body>
+</html>
